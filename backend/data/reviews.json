@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1761055015072,
+    "restaurantId": 1,
+    "userName": "สมชาย ใจดี",
+    "rating": 5,
+    "comment": "อร่อยมากครับ บรรยากาศดี พนักงานบริการดีเยี่ยม แนะนำเลยครับ",
+    "visitDate": "2025-10-21",
+    "createdAt": "2025-10-21T13:56:55.072Z"
+  },
+  {
+    "id": 1761066052257,
+    "restaurantId": 2,
+    "userName": "ณัฐวิโรจน์ สุทธิธารมงคล",
+    "rating": 5,
+    "comment": "อร่อยมากๆ จริงๆ",
+    "visitDate": "2025-10-21",
+    "createdAt": "2025-10-21T17:00:52.257Z"
+  },
+  {
+    "id": 1761123600916,
+    "restaurantId": 3,
+    "userName": "pichirakorn",
+    "rating": 5,
+    "comment": "This pizza is actually yummy :9",
+    "visitDate": "2025-10-22",
+    "createdAt": "2025-10-22T09:00:00.916Z"
+  }
+]

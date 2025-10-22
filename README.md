@@ -26,19 +26,17 @@
 ## วิธีติดตั้งและรัน
 
 ### Backend
-\`\`\`bash
-cd backend
-npm install
-cp .env.example .env
-npm run dev
-\`\`\`
+
+- cd backend
+- npm install
+- cp .env.example .env
+- npm run dev
 
 ### Frontend
-\`\`\`bash
-cd frontend
-npm install
-npm run dev
-\`\`\`
+
+- cd frontend
+- npm install
+- npm run dev
 
 ## API Endpoints
 - GET `/api/restaurants` - ดึงรายการร้านทั้งหมด
@@ -61,6 +59,3 @@ npm run dev
 ## ผู้พัฒนา
 - พิชิรกร ชาติปิระ
 - 67543210004-7
-
-## License
-MIT License
